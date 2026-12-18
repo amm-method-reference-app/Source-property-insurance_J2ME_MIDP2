@@ -1,0 +1,250 @@
+{
+ "subagents": {
+  "files": 1,
+  "unique_responses": 21,
+  "input": 4110,
+  "output": 18689,
+  "cache_read": 865813,
+  "cache_write": 198663,
+  "models": {
+   "claude-advantage-assist": 21
+  }
+ },
+ "source_records": 4936,
+ "snapshot_utc": "2026-12-18T09:59:31Z",
+ "unique_responses": 429,
+ "repeated_records_that_disagreed": 0,
+ "totals": {
+  "input": 193037,
+  "output": 2050821,
+  "cache_read": 44814130,
+  "cache_write": 2340993,
+  "thinking": 1606716,
+  "web_search": 0,
+  "web_fetch": 0
+ },
+ "by_model": {
+  "claude-advantage-assist": {
+   "responses": 429,
+   "input": 193037,
+   "output": 2050821,
+   "cache_read": 44814130,
+   "cache_write": 2340993
+  }
+ },
+ "first_utc": "2026-12-18T05:08:22.022000+00:00",
+ "last_utc": "2026-12-18T09:59:30.278000+00:00",
+ "wall_seconds": 17468.256,
+ "active_seconds_estimate": 17282.5300000001,
+ "phases": [
+  {
+   "phase": "Look at the workspace and any reference material",
+   "start": "2026-12-18T05:08:28.792000+00:00",
+   "end": "2026-12-18T05:10:29.981000+00:00",
+   "wall_seconds": 121.189,
+   "responses": 2,
+   "output": 1319,
+   "input": 4,
+   "cache_read": 102679,
+   "cache_write": 7070
+  },
+  {
+   "phase": "Confirm technology and era with you",
+   "start": "2026-12-18T05:10:29.981000+00:00",
+   "end": "2026-12-18T05:12:48.141000+00:00",
+   "wall_seconds": 138.16,
+   "responses": 4,
+   "output": 9039,
+   "input": 8,
+   "cache_read": 233625,
+   "cache_write": 5918
+  },
+  {
+   "phase": "Research the stack and pick versions",
+   "start": "2026-12-18T05:12:48.141000+00:00",
+   "end": "2026-12-18T05:18:04.974000+00:00",
+   "wall_seconds": 316.833,
+   "responses": 10,
+   "output": 29898,
+   "input": 20,
+   "cache_read": 524747,
+   "cache_write": 154119
+  },
+  {
+   "phase": "Build the application in phases",
+   "start": "2026-12-18T05:18:04.974000+00:00",
+   "end": "2026-12-18T05:32:08.127000+00:00",
+   "wall_seconds": 843.153,
+   "responses": 8,
+   "output": 116228,
+   "input": 141,
+   "cache_read": 541378,
+   "cache_write": 104409
+  },
+  {
+   "phase": "Write schema, core server infra, protocol contract",
+   "start": "2026-12-18T05:32:08.127000+00:00",
+   "end": "2026-12-18T05:55:47.663000+00:00",
+   "wall_seconds": 1419.536,
+   "responses": 29,
+   "output": 172884,
+   "input": 30998,
+   "cache_read": 3094575,
+   "cache_write": 193752
+  },
+  {
+   "phase": "Write remaining batch jobs (cancellation, fraud, reserves, reinsurance, aging, purge)",
+   "start": "2026-12-18T05:55:47.663000+00:00",
+   "end": "2026-12-18T06:04:41.177000+00:00",
+   "wall_seconds": 533.514,
+   "responses": 18,
+   "output": 47180,
+   "input": 12203,
+   "cache_read": 2042317,
+   "cache_write": 137010
+  },
+  {
+   "phase": "Write Document, Workflow, Report, Admin and System services",
+   "start": "2026-12-18T06:04:41.177000+00:00",
+   "end": "2026-12-18T06:08:17.073000+00:00",
+   "wall_seconds": 215.896,
+   "responses": 16,
+   "output": 25435,
+   "input": 73,
+   "cache_read": 1427046,
+   "cache_write": 50654
+  },
+  {
+   "phase": "Write HTTP server, dispatcher and Main",
+   "start": "2026-12-18T06:08:17.073000+00:00",
+   "end": "2026-12-18T06:12:08.035000+00:00",
+   "wall_seconds": 230.962,
+   "responses": 14,
+   "output": 21534,
+   "input": 11984,
+   "cache_read": 1791516,
+   "cache_write": 75005
+  },
+  {
+   "phase": "Write seeder, init/reset tool, config and build scripts",
+   "start": "2026-12-18T06:12:08.035000+00:00",
+   "end": "2026-12-18T06:21:58.245000+00:00",
+   "wall_seconds": 590.21,
+   "responses": 12,
+   "output": 47571,
+   "input": 12131,
+   "cache_read": 1196642,
+   "cache_write": 161802
+  },
+  {
+   "phase": "Write seeder and init/reset tool",
+   "start": "2026-12-18T06:21:58.245000+00:00",
+   "end": "2026-12-18T06:57:41.837000+00:00",
+   "wall_seconds": 2143.592,
+   "responses": 42,
+   "output": 233451,
+   "input": 13187,
+   "cache_read": 4564682,
+   "cache_write": 392920
+  },
+  {
+   "phase": "Write config templates, build.xml, scripts, LOC script",
+   "start": "2026-12-18T06:57:41.837000+00:00",
+   "end": "2026-12-18T07:12:23.121000+00:00",
+   "wall_seconds": 881.284,
+   "responses": 25,
+   "output": 134609,
+   "input": 13116,
+   "cache_read": 2570941,
+   "cache_write": 159067
+  },
+  {
+   "phase": "Write MIDlet client, JAD and manifest",
+   "start": "2026-12-18T07:12:23.121000+00:00",
+   "end": "2026-12-18T08:22:35.254000+00:00",
+   "wall_seconds": 4212.133,
+   "responses": 27,
+   "output": 818654,
+   "input": 38141,
+   "cache_read": 1929339,
+   "cache_write": 324532
+  },
+  {
+   "phase": "Write JUnit tests and run them",
+   "start": "2026-12-18T08:22:35.254000+00:00",
+   "end": "2026-12-18T08:24:48.586000+00:00",
+   "wall_seconds": 133.332,
+   "responses": 1,
+   "output": 17723,
+   "input": 2,
+   "cache_read": 66788,
+   "cache_write": 1405
+  },
+  {
+   "phase": "Write MIDlet client, JAD and manifest",
+   "start": "2026-12-18T08:24:48.586000+00:00",
+   "end": "2026-12-18T08:40:34.741000+00:00",
+   "wall_seconds": 946.155,
+   "responses": 29,
+   "output": 116242,
+   "input": 1123,
+   "cache_read": 3039500,
+   "cache_write": 76407
+  },
+  {
+   "phase": "Write JUnit tests and run them",
+   "start": "2026-12-18T08:40:34.741000+00:00",
+   "end": "2026-12-18T09:19:44.342000+00:00",
+   "wall_seconds": 2349.601,
+   "responses": 86,
+   "output": 178541,
+   "input": 40630,
+   "cache_read": 9224413,
+   "cache_write": 306546
+  },
+  {
+   "phase": "Run seed and integration checks, re-measure LOC",
+   "start": "2026-12-18T09:19:44.342000+00:00",
+   "end": "2026-12-18T09:34:18.996000+00:00",
+   "wall_seconds": 874.654,
+   "responses": 36,
+   "output": 17716,
+   "input": 261,
+   "cache_read": 3755696,
+   "cache_write": 37824
+  },
+  {
+   "phase": "Clean up scratch files and wrap up",
+   "start": "2026-12-18T09:34:18.996000+00:00",
+   "end": "2026-12-18T09:56:50.705000+00:00",
+   "wall_seconds": 1351.709,
+   "responses": 53,
+   "output": 46382,
+   "input": 12947,
+   "cache_read": 7454108,
+   "cache_write": 65431
+  },
+  {
+   "phase": "Write README, STATUS and ops docs",
+   "start": "2026-12-18T09:56:50.705000+00:00",
+   "end": "2026-12-18T09:59:22.126000+00:00",
+   "wall_seconds": 151.421,
+   "responses": 15,
+   "output": 15515,
+   "input": 902,
+   "cache_read": 1164000,
+   "cache_write": 37097
+  },
+  {
+   "phase": "Re-run LOC and usage scripts",
+   "start": "2026-12-18T09:59:22.126000+00:00",
+   "end": "2026-12-18T09:59:30.278000+00:00",
+   "wall_seconds": 8.152,
+   "responses": 1,
+   "output": 430,
+   "input": 2,
+   "cache_read": 90138,
+   "cache_write": 1742
+  }
+ ]
+}

@@ -1,0 +1,1001 @@
+{
+ "groups": {
+  "Config - properties and Ant build": {
+   "files": 5,
+   "physical": 123,
+   "nonblank": 111,
+   "code": 93
+  },
+  "Docs (md and html) - not source": {
+   "files": 6,
+   "physical": 445,
+   "nonblank": 366,
+   "code": 366
+  },
+  "SQL - schema": {
+   "files": 1,
+   "physical": 490,
+   "nonblank": 454,
+   "code": 442
+  },
+  "Scripts (bat and py)": {
+   "files": 15,
+   "physical": 891,
+   "nonblank": 796,
+   "code": 773
+  },
+  "Config - client descriptors": {
+   "files": 2,
+   "physical": 17,
+   "nonblank": 17,
+   "code": 17
+  },
+  "Application - MIDlet client (Java)": {
+   "files": 24,
+   "physical": 3500,
+   "nonblank": 3252,
+   "code": 3192
+  },
+  "Application - server and shared wire (Java)": {
+   "files": 62,
+   "physical": 8040,
+   "nonblank": 7352,
+   "code": 7081
+  },
+  "Tests - client (Java)": {
+   "files": 2,
+   "physical": 152,
+   "nonblank": 134,
+   "code": 130
+  },
+  "Tests - server and wire (Java)": {
+   "files": 17,
+   "physical": 2387,
+   "nonblank": 2144,
+   "code": 2107
+  }
+ },
+ "files": [
+  {
+   "file": ".gitignore",
+   "group": "Config - properties and Ant build",
+   "physical": 6,
+   "nonblank": 6,
+   "code": 6
+  },
+  {
+   "file": "build.xml",
+   "group": "Config - properties and Ant build",
+   "physical": 79,
+   "nonblank": 71,
+   "code": 63
+  },
+  {
+   "file": "README.md",
+   "group": "Docs (md and html) - not source",
+   "physical": 111,
+   "nonblank": 85,
+   "code": 85
+  },
+  {
+   "file": "config/db.local.properties",
+   "group": "Config - properties and Ant build",
+   "physical": 3,
+   "nonblank": 3,
+   "code": 2
+  },
+  {
+   "file": "config/db.local.properties.example",
+   "group": "Config - properties and Ant build",
+   "physical": 4,
+   "nonblank": 4,
+   "code": 2
+  },
+  {
+   "file": "config/server.properties",
+   "group": "Config - properties and Ant build",
+   "physical": 31,
+   "nonblank": 27,
+   "code": 20
+  },
+  {
+   "file": "database/01-schema.sql",
+   "group": "SQL - schema",
+   "physical": 490,
+   "nonblank": 454,
+   "code": 442
+  },
+  {
+   "file": "docs/ARCHITECTURE.md",
+   "group": "Docs (md and html) - not source",
+   "physical": 77,
+   "nonblank": 61,
+   "code": 61
+  },
+  {
+   "file": "docs/OPERATIONS.md",
+   "group": "Docs (md and html) - not source",
+   "physical": 84,
+   "nonblank": 61,
+   "code": 61
+  },
+  {
+   "file": "docs/project-summary.html",
+   "group": "Docs (md and html) - not source",
+   "physical": 51,
+   "nonblank": 51,
+   "code": 51
+  },
+  {
+   "file": "docs/STATUS.md",
+   "group": "Docs (md and html) - not source",
+   "physical": 78,
+   "nonblank": 64,
+   "code": 64
+  },
+  {
+   "file": "docs/token-usage-and-time.html",
+   "group": "Docs (md and html) - not source",
+   "physical": 44,
+   "nonblank": 44,
+   "code": 44
+  },
+  {
+   "file": "scripts/backup-db.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 14,
+   "nonblank": 14,
+   "code": 12
+  },
+  {
+   "file": "scripts/build.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 8,
+   "nonblank": 8,
+   "code": 7
+  },
+  {
+   "file": "scripts/check-env.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 11,
+   "nonblank": 11,
+   "code": 11
+  },
+  {
+   "file": "scripts/env.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 13,
+   "nonblank": 13,
+   "code": 10
+  },
+  {
+   "file": "scripts/init-db.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 8,
+   "nonblank": 8,
+   "code": 6
+  },
+  {
+   "file": "scripts/loc.py",
+   "group": "Scripts (bat and py)",
+   "physical": 177,
+   "nonblank": 160,
+   "code": 160
+  },
+  {
+   "file": "scripts/make_docs.py",
+   "group": "Scripts (bat and py)",
+   "physical": 335,
+   "nonblank": 289,
+   "code": 289
+  },
+  {
+   "file": "scripts/reset-db.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 8,
+   "nonblank": 8,
+   "code": 6
+  },
+  {
+   "file": "scripts/run-client.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 13,
+   "nonblank": 13,
+   "code": 10
+  },
+  {
+   "file": "scripts/run-tests.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 6,
+   "nonblank": 6,
+   "code": 4
+  },
+  {
+   "file": "scripts/seed-db.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 8,
+   "nonblank": 8,
+   "code": 6
+  },
+  {
+   "file": "scripts/session_usage.py",
+   "group": "Scripts (bat and py)",
+   "physical": 161,
+   "nonblank": 147,
+   "code": 146
+  },
+  {
+   "file": "scripts/smoke-test.py",
+   "group": "Scripts (bat and py)",
+   "physical": 111,
+   "nonblank": 93,
+   "code": 93
+  },
+  {
+   "file": "scripts/start-server.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 8,
+   "nonblank": 8,
+   "code": 6
+  },
+  {
+   "file": "scripts/stop-server.bat",
+   "group": "Scripts (bat and py)",
+   "physical": 10,
+   "nonblank": 10,
+   "code": 7
+  },
+  {
+   "file": "src/client/PropertyInsurance.jad",
+   "group": "Config - client descriptors",
+   "physical": 9,
+   "nonblank": 9,
+   "code": 9
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Action.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 6,
+   "nonblank": 5,
+   "code": 4
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Actions.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 37,
+   "nonblank": 31,
+   "code": 30
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/AdminScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 417,
+   "nonblank": 397,
+   "code": 395
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Api.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 177,
+   "nonblank": 164,
+   "code": 155
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/BillingScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 316,
+   "nonblank": 300,
+   "code": 298
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/ClaimScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 322,
+   "nonblank": 307,
+   "code": 303
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/CustomerScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 268,
+   "nonblank": 256,
+   "code": 255
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/DashboardScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 42,
+   "nonblank": 38,
+   "code": 36
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/DocumentScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 195,
+   "nonblank": 182,
+   "code": 181
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/FormDone.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 9,
+   "nonblank": 7,
+   "code": 6
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/FormScreen.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 219,
+   "nonblank": 197,
+   "code": 190
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/ListScreen.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 55,
+   "nonblank": 49,
+   "code": 48
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/MenuScreen.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 59,
+   "nonblank": 51,
+   "code": 49
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Page.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 67,
+   "nonblank": 56,
+   "code": 54
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/PolicyScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 323,
+   "nonblank": 308,
+   "code": 306
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/PropertyInsuranceMidlet.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 212,
+   "nonblank": 194,
+   "code": 188
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Reply.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 13,
+   "nonblank": 10,
+   "code": 8
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/ReportScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 123,
+   "nonblank": 114,
+   "code": 112
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/RowAction.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 6,
+   "nonblank": 5,
+   "code": 4
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/RowFormat.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 6,
+   "nonblank": 5,
+   "code": 4
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Ui.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 176,
+   "nonblank": 154,
+   "code": 148
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/UnderwritingScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 244,
+   "nonblank": 232,
+   "code": 231
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/Who.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 59,
+   "nonblank": 51,
+   "code": 49
+  },
+  {
+   "file": "src/client/com/amm/pi/midlet/WorkScreens.java",
+   "group": "Application - MIDlet client (Java)",
+   "physical": 149,
+   "nonblank": 139,
+   "code": 138
+  },
+  {
+   "file": "src/client/META-INF/MANIFEST.MF",
+   "group": "Config - client descriptors",
+   "physical": 8,
+   "nonblank": 8,
+   "code": 8
+  },
+  {
+   "file": "src/common/com/amm/pi/wire/Money.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 106,
+   "nonblank": 101,
+   "code": 92
+  },
+  {
+   "file": "src/common/com/amm/pi/wire/Request.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 54,
+   "nonblank": 43,
+   "code": 39
+  },
+  {
+   "file": "src/common/com/amm/pi/wire/Response.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 109,
+   "nonblank": 91,
+   "code": 85
+  },
+  {
+   "file": "src/common/com/amm/pi/wire/WireCodec.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 193,
+   "nonblank": 184,
+   "code": 176
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/CancellationNoticeJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 56,
+   "nonblank": 51,
+   "code": 47
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/ClaimsAgingJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 43,
+   "nonblank": 38,
+   "code": 37
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/ExpirationJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 45,
+   "nonblank": 40,
+   "code": 39
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/FraudScoringJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 34,
+   "nonblank": 29,
+   "code": 28
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/Job.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 96,
+   "nonblank": 83,
+   "code": 74
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/JobRunner.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 149,
+   "nonblank": 138,
+   "code": 133
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/PaymentBatchJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 105,
+   "nonblank": 99,
+   "code": 94
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/PurgeJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 36,
+   "nonblank": 31,
+   "code": 30
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/ReinsuranceAllocationJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 33,
+   "nonblank": 28,
+   "code": 27
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/RenewalJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 43,
+   "nonblank": 38,
+   "code": 37
+  },
+  {
+   "file": "src/server/com/amm/pi/server/batch/ReserveRecalcJob.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 48,
+   "nonblank": 43,
+   "code": 39
+  },
+  {
+   "file": "src/server/com/amm/pi/server/db/Connect.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 51,
+   "nonblank": 44,
+   "code": 39
+  },
+  {
+   "file": "src/server/com/amm/pi/server/db/Database.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 198,
+   "nonblank": 177,
+   "code": 165
+  },
+  {
+   "file": "src/server/com/amm/pi/server/db/Faults.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 30,
+   "nonblank": 24,
+   "code": 19
+  },
+  {
+   "file": "src/server/com/amm/pi/server/db/Jdbc.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 136,
+   "nonblank": 124,
+   "code": 118
+  },
+  {
+   "file": "src/server/com/amm/pi/server/db/SchemaTool.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 146,
+   "nonblank": 134,
+   "code": 123
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/CessionCalculator.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 37,
+   "nonblank": 34,
+   "code": 29
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/ClaimRules.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 68,
+   "nonblank": 61,
+   "code": 59
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/PolicyStates.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 23,
+   "nonblank": 20,
+   "code": 19
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/Premium.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 17,
+   "nonblank": 15,
+   "code": 14
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/RatingEngine.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 107,
+   "nonblank": 98,
+   "code": 87
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/RatingTables.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 84,
+   "nonblank": 72,
+   "code": 69
+  },
+  {
+   "file": "src/server/com/amm/pi/server/rules/UwRules.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 95,
+   "nonblank": 86,
+   "code": 85
+  },
+  {
+   "file": "src/server/com/amm/pi/server/security/Audit.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 28,
+   "nonblank": 22,
+   "code": 21
+  },
+  {
+   "file": "src/server/com/amm/pi/server/security/Authenticator.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 160,
+   "nonblank": 150,
+   "code": 147
+  },
+  {
+   "file": "src/server/com/amm/pi/server/security/PasswordHasher.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 108,
+   "nonblank": 95,
+   "code": 90
+  },
+  {
+   "file": "src/server/com/amm/pi/server/security/Perms.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 84,
+   "nonblank": 76,
+   "code": 75
+  },
+  {
+   "file": "src/server/com/amm/pi/server/security/Session.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 71,
+   "nonblank": 57,
+   "code": 56
+  },
+  {
+   "file": "src/server/com/amm/pi/server/security/Sessions.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 71,
+   "nonblank": 60,
+   "code": 56
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/AdminService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 407,
+   "nonblank": 379,
+   "code": 371
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/BillingOps.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 150,
+   "nonblank": 140,
+   "code": 132
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/BillingService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 235,
+   "nonblank": 220,
+   "code": 219
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/ClaimOps.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 308,
+   "nonblank": 287,
+   "code": 274
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/ClaimService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 297,
+   "nonblank": 277,
+   "code": 276
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/CustomerService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 251,
+   "nonblank": 235,
+   "code": 234
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/DocumentService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 343,
+   "nonblank": 322,
+   "code": 315
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/Names.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 15,
+   "nonblank": 13,
+   "code": 12
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/PolicyOps.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 432,
+   "nonblank": 408,
+   "code": 395
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/PolicyService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 229,
+   "nonblank": 212,
+   "code": 211
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/RatingStore.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 38,
+   "nonblank": 33,
+   "code": 32
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/ReportService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 168,
+   "nonblank": 159,
+   "code": 155
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/ServiceBase.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 91,
+   "nonblank": 76,
+   "code": 72
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/SystemService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 85,
+   "nonblank": 77,
+   "code": 76
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/UnderwritingService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 203,
+   "nonblank": 190,
+   "code": 188
+  },
+  {
+   "file": "src/server/com/amm/pi/server/service/WorkflowService.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 156,
+   "nonblank": 145,
+   "code": 144
+  },
+  {
+   "file": "src/server/com/amm/pi/server/tools/DemoTool.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 155,
+   "nonblank": 146,
+   "code": 139
+  },
+  {
+   "file": "src/server/com/amm/pi/server/tools/ReferenceData.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 127,
+   "nonblank": 114,
+   "code": 110
+  },
+  {
+   "file": "src/server/com/amm/pi/server/tools/Seed.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 668,
+   "nonblank": 613,
+   "code": 596
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/Clock.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 55,
+   "nonblank": 46,
+   "code": 40
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/Config.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 87,
+   "nonblank": 75,
+   "code": 69
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/Csv.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 70,
+   "nonblank": 64,
+   "code": 63
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/Dates.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 108,
+   "nonblank": 95,
+   "code": 92
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/Log.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 71,
+   "nonblank": 63,
+   "code": 62
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/ServiceException.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 21,
+   "nonblank": 17,
+   "code": 16
+  },
+  {
+   "file": "src/server/com/amm/pi/server/util/Validation.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 197,
+   "nonblank": 178,
+   "code": 175
+  },
+  {
+   "file": "src/server/com/amm/pi/server/web/Dispatcher.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 199,
+   "nonblank": 186,
+   "code": 180
+  },
+  {
+   "file": "src/server/com/amm/pi/server/web/HttpGateway.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 127,
+   "nonblank": 118,
+   "code": 112
+  },
+  {
+   "file": "src/server/com/amm/pi/server/web/Main.java",
+   "group": "Application - server and shared wire (Java)",
+   "physical": 83,
+   "nonblank": 78,
+   "code": 73
+  },
+  {
+   "file": "test/client/com/amm/pi/wire/MoneyTest.java",
+   "group": "Tests - client (Java)",
+   "physical": 65,
+   "nonblank": 56,
+   "code": 53
+  },
+  {
+   "file": "test/client/com/amm/pi/wire/WireCodecTest.java",
+   "group": "Tests - client (Java)",
+   "physical": 87,
+   "nonblank": 78,
+   "code": 77
+  },
+  {
+   "file": "test/server/com/amm/pi/server/AllTests.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 55,
+   "nonblank": 51,
+   "code": 50
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/ConcurrencyTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 155,
+   "nonblank": 146,
+   "code": 145
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/GatewayTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 144,
+   "nonblank": 129,
+   "code": 128
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/JobTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 109,
+   "nonblank": 99,
+   "code": 98
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/PersistenceTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 46,
+   "nonblank": 40,
+   "code": 39
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/RollbackTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 177,
+   "nonblank": 160,
+   "code": 156
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/SecurityTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 166,
+   "nonblank": 149,
+   "code": 148
+  },
+  {
+   "file": "test/server/com/amm/pi/server/integration/WorkflowTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 276,
+   "nonblank": 255,
+   "code": 254
+  },
+  {
+   "file": "test/server/com/amm/pi/server/rules/CessionCalculatorTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 51,
+   "nonblank": 43,
+   "code": 42
+  },
+  {
+   "file": "test/server/com/amm/pi/server/rules/ClaimRulesTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 96,
+   "nonblank": 81,
+   "code": 81
+  },
+  {
+   "file": "test/server/com/amm/pi/server/rules/PolicyAndUwRulesTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 113,
+   "nonblank": 95,
+   "code": 95
+  },
+  {
+   "file": "test/server/com/amm/pi/server/rules/RatingEngineTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 138,
+   "nonblank": 122,
+   "code": 121
+  },
+  {
+   "file": "test/server/com/amm/pi/server/security/PasswordHasherTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 67,
+   "nonblank": 58,
+   "code": 58
+  },
+  {
+   "file": "test/server/com/amm/pi/server/support/IntegrationCase.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 233,
+   "nonblank": 206,
+   "code": 190
+  },
+  {
+   "file": "test/server/com/amm/pi/server/tools/DemoToolTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 267,
+   "nonblank": 246,
+   "code": 241
+  },
+  {
+   "file": "test/server/com/amm/pi/server/util/ConfigTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 68,
+   "nonblank": 60,
+   "code": 60
+  },
+  {
+   "file": "test/server/com/amm/pi/server/util/UtilTest.java",
+   "group": "Tests - server and wire (Java)",
+   "physical": 226,
+   "nonblank": 204,
+   "code": 201
+  }
+ ],
+ "app": 10273,
+ "tests": 2237,
+ "total": 12510
+}

@@ -1,0 +1,9 @@
+MIDlet-1: Property Insurance, , com.amm.pi.midlet.PropertyInsuranceMidlet
+MIDlet-Name: Property Insurance Training Client
+MIDlet-Vendor: Training Sample (fictional)
+MIDlet-Version: 1.0.0
+MIDlet-Jar-URL: PropertyInsurance.jar
+MIDlet-Jar-Size: 0
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+PI-Server-URL: http://127.0.0.1:8085/pi

@@ -1,0 +1,6 @@
+build/
+data/
+logs/
+config/db.local.properties
+*.class
+backups/

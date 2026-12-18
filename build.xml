@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Apache Ant 1.7.1 build for the Property Insurance J2ME (MIDP 2.0 / CLDC 1.1) training system.
+  Run through scripts\build.bat, which sets tools.lib and JAVA_HOME. Targets:
+    clean, server, client, tests, test, jar-client, all
+  The client and the shared wire package are compiled with -source/-target 1.3 against the CLDC 1.1 and
+  MIDP 2.0 API jars (bootclasspath), so classes use class-file major version 47 and no Java 5+ library calls.
+  Preverification (needed on real handsets) is NOT performed: the Sun Wireless Toolkit preverifier is not available here.
+-->
+<project name="pi-j2me" default="all" basedir=".">
+  <property name="tools.lib" value="C:/AMM/tools-j2me/lib"/>
+  <property name="build" value="build"/>
+
+  <path id="server.cp">
+    <pathelement location="${tools.lib}/hsqldb-1.8.0.10.jar"/>
+  </path>
+  <path id="client.boot">
+    <pathelement location="${tools.lib}/cldcapi11-2.0.4.jar"/>
+    <pathelement location="${tools.lib}/midpapi20-2.0.4.jar"/>
+  </path>
+  <path id="test.cp">
+    <pathelement location="${build}/server"/>
+    <pathelement location="${build}/client"/>
+    <pathelement location="${build}/tests"/>
+    <pathelement location="${tools.lib}/hsqldb-1.8.0.10.jar"/>
+    <pathelement location="${tools.lib}/junit-3.8.2.jar"/>
+  </path>
+
+  <target name="clean">
+    <delete dir="${build}"/>
+  </target>
+
+  <target name="server">
+    <mkdir dir="${build}/server"/>
+    <javac destdir="${build}/server" source="1.6" target="1.6" encoding="UTF-8" debug="true" includeantruntime="false">
+      <src path="src/common"/>
+      <src path="src/server"/>
+      <classpath refid="server.cp"/>
+    </javac>
+  </target>
+
+  <target name="client">
+    <mkdir dir="${build}/client"/>
+    <javac destdir="${build}/client" source="1.3" target="1.3" encoding="UTF-8" debug="false" includeantruntime="false"
+           bootclasspathref="client.boot">
+      <src path="src/common"/>
+      <src path="src/client"/>
+    </javac>
+  </target>
+
+  <target name="jar-client" depends="client">
+    <mkdir dir="${build}/dist"/>
+    <jar destfile="${build}/dist/PropertyInsurance.jar" manifest="src/client/META-INF/MANIFEST.MF" basedir="${build}/client"/>
+    <copy file="src/client/PropertyInsurance.jad" todir="${build}/dist" overwrite="true"/>
+    <length file="${build}/dist/PropertyInsurance.jar" property="client.jar.size"/>
+    <replace file="${build}/dist/PropertyInsurance.jad" token="MIDlet-Jar-Size: 0" value="MIDlet-Jar-Size: ${client.jar.size}"/>
+  </target>
+
+  <target name="tests" depends="server,client">
+    <mkdir dir="${build}/tests"/>
+    <javac destdir="${build}/tests" source="1.6" target="1.6" encoding="UTF-8" debug="true" includeantruntime="false">
+      <src path="test/server"/>
+      <src path="test/client"/>
+      <classpath refid="test.cp"/>
+    </javac>
+  </target>
+
+  <target name="test" depends="tests">
+    <mkdir dir="${build}/reports"/>
+    <java classname="com.amm.pi.server.AllTests" fork="true" failonerror="true" output="${build}/reports/test-output.txt"
+          logError="true">
+      <classpath refid="test.cp"/>
+      <jvmarg value="-Dpi.test.tmp=${build}/testdata"/>
+    </java>
+    <echo>Tests passed; output in ${build}/reports/test-output.txt</echo>
+  </target>
+
+  <target name="all" depends="server,client,jar-client"/>
+</project>
